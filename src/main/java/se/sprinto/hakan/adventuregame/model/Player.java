@@ -35,7 +35,7 @@ public class Player extends AbstractCharacter {
         this.cellarKey = cellarKey;
     }
 
-    public boolean hasCellarKay() {
+    public boolean hasCellarKey() {
         return cellarKey;
     }
 

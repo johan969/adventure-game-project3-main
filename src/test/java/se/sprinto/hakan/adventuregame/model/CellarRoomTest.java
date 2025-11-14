@@ -4,7 +4,6 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import se.sprinto.hakan.adventuregame.view.FakeUI;
 
-import java.util.ArrayList;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
@@ -32,7 +31,7 @@ class CellarRoomTest {
 
         fakeUI.setInput("ja");
         new CellarRoom().enterRoom(player, fakeUI);
-        assertTrue(player.hasCellarKay());
+        assertTrue(player.hasCellarKey());
 
     }
     @Test
@@ -44,7 +43,7 @@ class CellarRoomTest {
 
         new CellarRoom().enterRoom(player, fakeUI);
 
-        assertTrue(player.hasCellarKay());
+        assertTrue(player.hasCellarKey());
     }
 
 }

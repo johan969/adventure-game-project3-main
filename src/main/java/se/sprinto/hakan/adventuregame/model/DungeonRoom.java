@@ -13,6 +13,28 @@ public class DungeonRoom implements Room {
             player.setStrength(player.getStrength() + 5000);
         }
 
+//        if (player.hasDefeatedEnemy()){
+//
+//            Enemy dragon = new Enemy("Smaug", 10000, 0, 1);
+//            Ally wizard = new Ally("Wiz", 100);
+//
+//            while (player.isAlive() && dragon.isAlive()) {
+//                String choice = ui.getInput("Vill du (a)ttackera eller (r)etirera?");
+//                if (choice.equalsIgnoreCase("a")) {
+//                    player.attack(dragon);
+//                    ui.showMessage("Du attackerar Smaug! Smaugs HP: " + dragon.getHealth());
+//                    if (player.hasWand())
+//                        wizard.attack(dragon);
+//                    ui.showMessage("Den mystiska mannen attakerar Smaug! Smaugs HP: " + dragon.getHealth());
+//
+//
+//            }
+//
+//
+//        }
+
+
+
         while (player.isAlive() && goblin.isAlive()) {
             String choice = ui.getInput("Vill du (a)ttackera eller (r)etirera?");
             if (choice.equalsIgnoreCase("a")) {

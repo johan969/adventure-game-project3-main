@@ -16,7 +16,7 @@ public class CellarRoom implements Room{
 
             String choice = ui.getInput("Vill du undersöka dörren? (ja/nej)");
             if(choice.equalsIgnoreCase("ja")){
-                if (player.hasCellarKay()) {
+                if (player.hasCellarKey()) {
                     ui.showMessage("Du öppnar dörren med nyckeln!");
                     break;
                 } if (player.hasWand()) {
@@ -32,7 +32,7 @@ public class CellarRoom implements Room{
             String choice2 = ui.getInput("Vill du undersöka rummet? (ja/nej) ");
 
             if(choice2.equalsIgnoreCase("ja")){
-                if (!player.hasCellarKay()){
+                if (!player.hasCellarKey()){
                     ui.showMessage("Du undersöker rummet och hittar en nyckel under en vas");
                     player.setCellarKey(true);
                 }else {

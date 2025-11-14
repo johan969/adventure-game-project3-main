@@ -14,14 +14,14 @@ public class EmptyRoom implements Room {
             ui.showMessage("Du viftar med din trollstav, och en dörr uppenbara sig ");
             String input = ui.getInput("Vill du undersöka dörren? (Ja/nej)");
 
-            if (input.equalsIgnoreCase("Ja") && player.hasCellarKay() && player.hasFoundKey()) {
+            if (input.equalsIgnoreCase("Ja") && player.hasCellarKey() && player.hasFoundKey()) {
                 ui.showMessage("Du testar nyckeln du hittde i förrådet och den passar");
                 ui.showMessage("Du öppnar dörren och hittar en kista");
                 ui.showMessage("Du öppnar kistan med nyckel från skattkammaren och hittar ett svärd");
                 player.setSword(true);
                 player.addScore(100);
 
-            } else if (input.equalsIgnoreCase("Ja")&& player.hasCellarKay()) {
+            } else if (input.equalsIgnoreCase("Ja")&& player.hasCellarKey()) {
                 ui.showMessage("Du testar nyckeln du hittde i förrådet och den passar");
                 ui.showMessage("Du öppnar dörren och hittar en kista");
                 ui.showMessage("Du testar öppna kistan men den är låst");
